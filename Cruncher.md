@@ -115,7 +115,7 @@ The meaning of the different tags and their possible values are defined below
  csvlayout | Layout of the csv files (series only) | list (default), htable, vtable
  csvseparator |	List separator of the csv file | (“,”) by default 
  ndecs | Number of decimals used in the output | 6 by default
- policy | refreshing policy of the processing | fixed, parameters, lastoutliers, outliers, stochastic, complete
+ policy | refreshing policy of the processing | fixed, parameters (default), lastoutliers, outliers, stochastic, complete
  output | Output folder | Full path of the output folder; could be empty (by default, it is <workspace>/Output)
  matrix.item | Items of the matrix output | See the output dictionary for details
  tsmatrix.series | Generated series |  See the output dictionary for details
