@@ -1,8 +1,8 @@
-#Quick Install Guide
+# Quick Install Guide
 
 This guide provides basic installation instructions of **JDemetra+** for users.
 
-##System requirements
+## System requirements
 
 JDemetra+ runs on operating systems that support the Java VM (Virtual Machine) such as:
 
@@ -13,11 +13,11 @@ JDemetra+ runs on operating systems that support the Java VM (Virtual Machine) s
 
 JDemetra+ should also run on the various other Linux distributions.
 
-##Required software
+## Required software
 
 JDemetra+ runs on the **Java SE Runtime Environment (JRE) version 7 update 25 or later**. You can download the JRE for your platform at [http://www.oracle.com/technetwork/java/javase/downloads](http://www.oracle.com/technetwork/java/javase/downloads).
 
-##Installation instructions
+## Installation instructions
 
 1. Download the platform-independent zip package at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
@@ -26,7 +26,7 @@ JDemetra+ runs on the **Java SE Runtime Environment (JRE) version 7 update 25 or
    Windows: `nbdemetra64.exe`  
    Linux, Solaris and Mac OS X: `$ ./nbdemetra`
 
-##Troubleshooting
+## Troubleshooting
 
 If the launching of JDemetra+ fails, you can try the following operations:
 
@@ -36,7 +36,7 @@ If the launching of JDemetra+ fails, you can try the following operations:
    Linux and Solaris: `~/.nbdemetra/dev/var/log/`  
    Mac OS X: `~/Library/Application Support/.nbdemetra/dev/var/log/`
 
-##A few tips
+## A few tips
 
 * You can run JDemetra+ with a **specific JRE** (not system default) by either
   * editing the config file `nbdemetra/etc/nbdemetra.conf` (see `jdkhome`)
