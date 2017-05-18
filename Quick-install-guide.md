@@ -38,7 +38,15 @@ If the launching of JDemetra+ fails, you can try the following operations:
 
 ## A few tips
 
+It is possible to customize the startup parameters of JDemetra+.  
+These parameters can be set by adding an option on the command line or by editing the config file `nbdemetra/etc/nbdemetra.conf`.
+
 * You can run JDemetra+ with a **specific JRE** (not system default) by either
-  * editing the config file `nbdemetra/etc/nbdemetra.conf` (see `jdkhome`)
-  * adding the parameter `--jdkhome` when launching the application  
+  * editing the `jdkhome` property of the config file  
+  * adding the parameter `--jdkhome` on the command line  
   e.g. `nbdemetra64.exe --jdkhome "C:\path_to_java"`
+* You can use a **custom user directory** by either
+  * editing the `default_userdir` property of the config file  
+  * adding the parameter `--userdir` on the command line  
+  e.g. `nbdemetra64.exe --userdir "C:\path_to_user_dir"`
+
