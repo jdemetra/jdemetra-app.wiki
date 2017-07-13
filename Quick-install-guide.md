@@ -15,7 +15,7 @@ JDemetra+ should also run on the various other Linux distributions.
 
 ## Required software
 
-JDemetra+ runs on the **Java SE Runtime Environment (JRE) version 7 update 25 or later**. You can download the JRE for your platform at [http://www.oracle.com/technetwork/java/javase/downloads](http://www.oracle.com/technetwork/java/javase/downloads).
+JDemetra+ runs on the **Java SE Runtime Environment (JRE) version 8 or later**. You can download the JRE for your platform at [http://www.oracle.com/technetwork/java/javase/downloads](http://www.oracle.com/technetwork/java/javase/downloads).
 
 ## Installation instructions
 
