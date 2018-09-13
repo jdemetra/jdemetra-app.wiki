@@ -47,6 +47,10 @@ If the launching of JDemetra+ fails, you can try the following operations:
    Windows: `%appdata%/.nbdemetra/dev/var/log/`  
    Linux and Solaris: `~/.nbdemetra/dev/var/log/`  
    Mac OS X: `~/Library/Application Support/.nbdemetra/dev/var/log/`
+3. **Clear the cache** in your home directory by deleting the following folder:  
+   Windows: `%appdata%/.nbdemetra/dev/var/cache/`  
+   Linux and Solaris: `~/.nbdemetra/dev/var/cache/`  
+   Mac OS X: `~/Library/Application Support/.nbdemetra/dev/var/cache/`
 
 ## A few tips
 
