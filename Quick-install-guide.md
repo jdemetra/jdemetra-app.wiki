@@ -38,6 +38,16 @@ This can be done by either
 * adding some parameters to the command line  
    e.g. `nbdemetra64.exe --jdkhome "C:\path_to_java9" -J--add-modules=java.xml.bind`
 
+## Config file
+
+The **main config file** of JDemetra+ is located at `nbdemetra/etc/nbdemetra.conf`.  
+It can be used to customize the launch parameters of the application such as:
+- the user directory (`userdir`)
+- the JRE runtime to use (`jdkhome`)
+
+There is also a **user config file** that overrides the main file and is located at `userdir/etc/nvdemetra.conf/`.  
+It is useful when a user needs a specific configuration or if the user has not the permission to modify the main config.
+
 ## Troubleshooting
 
 If the launching of JDemetra+ fails, you can try the following operations:
