@@ -13,7 +13,7 @@ JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to
 1. Download the platform-independent zip package at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
 2. Extract it to any folder on your system
-3. Run the executable file located in the `nbdemetra/bin` directory:  
+3. Run the executable file located in the `_DEMETRA_PATH_/bin` directory:  
    Windows: `nbdemetra64.exe`  
    Linux, Solaris and macOS: `$ ./nbdemetra`
 
@@ -23,22 +23,22 @@ To run JDemetra+ with Java 9, you need to add two options at launch:
 2. the optional module that allows an XML engine (JAXB) to be available at runtime
 
 This can be done by either
-* editing the config file `nbdemetra/etc/nbdemetra.conf`  
-  * `jdkhome="C:\path_to_java9"`  
+* editing the config file `_DEMETRA_PATH_/etc/nbdemetra.conf`  
+  * `jdkhome="_JAVA_PATH_"`  
   * `default_options="-J--add-modules=java.xml.bind`  
 * adding some parameters to the command line  
-   e.g. `nbdemetra64.exe --jdkhome "C:\path_to_java9" -J--add-modules=java.xml.bind`
+   e.g. `nbdemetra64.exe --jdkhome "_JAVA_PATH_" -J--add-modules=java.xml.bind`
 
 ## Config file
 
-The **main config file** of JDemetra+ is located at `{demetra-install-dir}/etc/nbdemetra.conf`.  
+The **main config file** of JDemetra+ is located at `_DEMETRA_PATH_/etc/nbdemetra.conf`.  
 It can be used to customize the launch parameters of the application such as:
 - `*_userdir`: the user directory where logs, cache, plugins are stored
 - `jdkhome`: the location of the Java runtime used to run JDemetra+ on
 - `default_options`: any parameters passed to the Java runtime or JDemetra+ during startup such as memory configuration parameters, debugging options, fontsize, look and feel switches, ...
 - `extra_clusters`: the paths to additional clusters separated by colons (Linux, Solaris, macOS) or semicolons (Windows)
 
-There is also a **user config file** that overrides the main file and is located at `{user-dir}/etc/nbdemetra.conf`.  
+There is also a **user config file** that overrides the main file and is located at `_USERDIR_PATH_/etc/nbdemetra.conf`.  
 It is useful when a user needs a specific configuration or if the user has not the permission to modify the main config.
 
 ## Troubleshooting
@@ -58,14 +58,14 @@ If the launching of JDemetra+ fails, you can try the following operations:
 ## A few tips
 
 It is possible to customize the startup parameters of JDemetra+.  
-These parameters can be set by adding an option on the command line or by editing the config file `nbdemetra/etc/nbdemetra.conf`.
+These parameters can be set by adding an option on the command line or by editing the config file `_DEMETRA_PATH_/etc/nbdemetra.conf`.
 
 * You can run JDemetra+ with a **specific JRE** (not system default) by either
   * editing the `jdkhome` property of the config file  
   * adding the parameter `--jdkhome` on the command line  
-  e.g. `nbdemetra64.exe --jdkhome "C:\path_to_java"`
+  e.g. `nbdemetra64.exe --jdkhome "_JAVA_PATH_"`
 * You can use a **custom user directory** by either
   * editing the `default_userdir` property of the config file  
   * adding the parameter `--userdir` on the command line  
-  e.g. `nbdemetra64.exe --userdir "C:\path_to_user_dir"`
+  e.g. `nbdemetra64.exe --userdir "_USERDIR_PATH_"`
 
