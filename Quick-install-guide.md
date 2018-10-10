@@ -51,14 +51,10 @@ If the launching of JDemetra+ fails, you can try the following operations:
 
 ## A few tips
 
-It is possible to customize the startup parameters of JDemetra+.  
-These parameters can be set by adding an option on the command line or by [editing the config file](#config-file) 
-* You can run JDemetra+ with a **specific JRE** (not system default) by either
-  * editing the `jdkhome` property of the config file  
-  * adding the parameter `--jdkhome` on the command line  
+It is possible to **customize** the **startup** of JDemetra+ by [editing the config file](#config-file) or by adding some **options on the command line**.  
+Most common options are:
+* `--jdkhome` to run on a **specific JRE**  
   e.g. `nbdemetra64.exe --jdkhome "_JAVA_PATH_"`
-* You can use a **custom user directory** by either
-  * editing the `default_userdir` property of the config file  
-  * adding the parameter `--userdir` on the command line  
+* `--userdir` to use a **custom user directory**  
   e.g. `nbdemetra64.exe --userdir "_USERDIR_PATH_"`
 
