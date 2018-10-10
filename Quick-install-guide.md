@@ -23,7 +23,7 @@ To run JDemetra+ with Java 9, you need to add two options at launch:
 2. the optional module that allows an XML engine (JAXB) to be available at runtime
 
 This can be done by either
-* editing the config file `_DEMETRA_PATH_/etc/nbdemetra.conf`  
+* [editing the config file](#config-file)  
   * `jdkhome="_JAVA_PATH_"`  
   * `default_options="-J--add-modules=java.xml.bind`  
 * adding some parameters to the command line  
@@ -58,8 +58,7 @@ If the launching of JDemetra+ fails, you can try the following operations:
 ## A few tips
 
 It is possible to customize the startup parameters of JDemetra+.  
-These parameters can be set by adding an option on the command line or by editing the config file `_DEMETRA_PATH_/etc/nbdemetra.conf`.
-
+These parameters can be set by adding an option on the command line or by [editing the config file](#config-file) 
 * You can run JDemetra+ with a **specific JRE** (not system default) by either
   * editing the `jdkhome` property of the config file  
   * adding the parameter `--jdkhome` on the command line  
