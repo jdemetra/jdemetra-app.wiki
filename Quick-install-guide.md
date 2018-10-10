@@ -28,7 +28,11 @@ To run JDemetra+ with Java 9 or 10, you need to [edit the config file](#config-f
 
 The **main config file** of JDemetra+ is located at `_DEMETRA_PATH_/etc/nbdemetra.conf`.  
 It can be used to customize the launch parameters of the application such as:
-- `*_userdir`: the user directory where logs, cache, plugins are stored
+- `*_userdir`: the location of the user directory where logs, cache and plugins are stored.  
+The default location depends on your platform:
+  - Windows: `%appdata%/.nbdemetra/dev`
+  - Linux and Solaris: `~/.nbdemetra/dev`
+  - macOS: `~/Library/Application Support/.nbdemetra/dev`
 - `jdkhome`: the location of the Java runtime used to run JDemetra+ on
 - `default_options`: any parameters passed to the Java runtime or JDemetra+ during startup such as memory configuration parameters, debugging options, fontsize, look and feel switches, ...
 - `extra_clusters`: the paths to additional clusters separated by colons (Linux, Solaris, macOS) or semicolons (Windows)
@@ -40,15 +44,9 @@ It is useful when a user needs a specific configuration or if the user has not t
 
 If the launching of JDemetra+ fails, you can try the following operations:
 
-1. **Check if Java SE** Runtime Environment (JRE) **is properly installed** by typing in the following command in a terminal: `java -version`
-2. **Check the logs** in your home directory:  
-   Windows: `%appdata%/.nbdemetra/dev/var/log/`  
-   Linux and Solaris: `~/.nbdemetra/dev/var/log/`  
-   macOS: `~/Library/Application Support/.nbdemetra/dev/var/log/`
-3. **Clear the cache** in your home directory by deleting the following folder:  
-   Windows: `%appdata%/.nbdemetra/dev/var/cache/`  
-   Linux and Solaris: `~/.nbdemetra/dev/var/cache/`  
-   macOS: `~/Library/Application Support/.nbdemetra/dev/var/cache/`
+1. **Check if Java SE is properly installed** by typing in the following command in a terminal: `java -version`
+2. **Check the logs** in the folder `_USERDIR_PATH_/var/log/`  
+3. **Clear the cache** by deleting the folder `_USERDIR_PATH_/var/cache/`  
 
 ## A few tips
 
