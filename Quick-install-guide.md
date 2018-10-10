@@ -1,21 +1,12 @@
 # Quick Install Guide
 
-This guide provides basic installation instructions of **JDemetra+** for users.
+This guide provides basic installation instructions of **JDemetra+ for users and system administrators**.
 
-## System requirements
+## System and software requirements
 
-JDemetra+ runs on operating systems that support the Java VM (Virtual Machine) such as:
+JDemetra+ runs on any operating systems that support the Java VM (Virtual Machine) such as Microsoft **Windows**, **Solaris** OS, Apple **macOS**, **Ubuntu** and other various **Linux** distributions.
 
-* Microsoft **Windows**
-* **Ubuntu**
-* **Solaris** OS
-* Apple **macOS** 
-
-JDemetra+ should also run on the various other Linux distributions.
-
-## Required software
-
-JDemetra+ runs on the **Java SE Runtime Environment (JRE) version 8 or later**. You can download the JRE for your platform at [http://www.oracle.com/technetwork/java/javase/downloads](http://www.oracle.com/technetwork/java/javase/downloads).
+JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on. You can download the JRE for your platform at [http://www.oracle.com/technetwork/java/javase/downloads](http://www.oracle.com/technetwork/java/javase/downloads).
 
 ## Installation instructions
 
