@@ -9,7 +9,7 @@ JDemetra+ runs on operating systems that support the Java VM (Virtual Machine) s
 * Microsoft **Windows**
 * **Ubuntu**
 * **Solaris** OS
-* Macintosh **OS X** 
+* Apple **macOS** 
 
 JDemetra+ should also run on the various other Linux distributions.
 
@@ -24,7 +24,7 @@ JDemetra+ runs on the **Java SE Runtime Environment (JRE) version 8 or later**. 
 2. Extract it to any folder on your system
 3. Run the executable file located in the `nbdemetra/bin` directory:  
    Windows: `nbdemetra64.exe`  
-   Linux, Solaris and Mac OS X: `$ ./nbdemetra`
+   Linux, Solaris and macOS: `$ ./nbdemetra`
 
 ### Java 9 specific instructions
 To run JDemetra+ with Java 9, you need to add two options at launch:
@@ -45,7 +45,7 @@ It can be used to customize the launch parameters of the application such as:
 - `*_userdir`: the user directory where logs, cache, plugins are stored
 - `jdkhome`: the location of the Java runtime used to run JDemetra+ on
 - `default_options`: any parameters passed to the Java runtime or JDemetra+ during startup such as memory configuration parameters, debugging options, fontsize, look and feel switches, ...
-- `extra_clusters`: the paths to additional clusters separated by colons (Linux, Solaris, Mac OS X) or semicolons (Windows)
+- `extra_clusters`: the paths to additional clusters separated by colons (Linux, Solaris, macOS) or semicolons (Windows)
 
 There is also a **user config file** that overrides the main file and is located at `{user-dir}/etc/nbdemetra.conf`.  
 It is useful when a user needs a specific configuration or if the user has not the permission to modify the main config.
@@ -58,11 +58,11 @@ If the launching of JDemetra+ fails, you can try the following operations:
 2. **Check the logs** in your home directory:  
    Windows: `%appdata%/.nbdemetra/dev/var/log/`  
    Linux and Solaris: `~/.nbdemetra/dev/var/log/`  
-   Mac OS X: `~/Library/Application Support/.nbdemetra/dev/var/log/`
+   macOS: `~/Library/Application Support/.nbdemetra/dev/var/log/`
 3. **Clear the cache** in your home directory by deleting the following folder:  
    Windows: `%appdata%/.nbdemetra/dev/var/cache/`  
    Linux and Solaris: `~/.nbdemetra/dev/var/cache/`  
-   Mac OS X: `~/Library/Application Support/.nbdemetra/dev/var/cache/`
+   macOS: `~/Library/Application Support/.nbdemetra/dev/var/cache/`
 
 ## A few tips
 
