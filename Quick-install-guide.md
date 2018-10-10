@@ -17,17 +17,12 @@ JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to
    Windows: `nbdemetra64.exe`  
    Linux, Solaris and macOS: `$ ./nbdemetra`
 
-### Java 9 specific instructions
-To run JDemetra+ with Java 9, you need to add two options at launch:
-1. the path to Java 9 binaries
-2. the optional module that allows an XML engine (JAXB) to be available at runtime
-
-This can be done by either
-* [editing the config file](#config-file)  
-  * `jdkhome="_JAVA_PATH_"`  
-  * `default_options="-J--add-modules=java.xml.bind`  
-* adding some parameters to the command line  
-   e.g. `nbdemetra64.exe --jdkhome "_JAVA_PATH_" -J--add-modules=java.xml.bind`
+### Java 9/10 specific instructions
+To run JDemetra+ with Java 9 or 10, you need to [edit the config file](#config-file):
+1. set the path to Java binaries  
+`jdkhome="_JAVA_PATH_"`
+2. add the module option that allows an XML engine (JAXB) to be available at runtime  
+`default_options="-J--add-modules=java.xml.bind ..."`
 
 ## Config file
 
