@@ -40,12 +40,14 @@ This can be done by either
 
 ## Config file
 
-The **main config file** of JDemetra+ is located at `nbdemetra/etc/nbdemetra.conf`.  
+The **main config file** of JDemetra+ is located at `{demetra-install-dir}/etc/nbdemetra.conf`.  
 It can be used to customize the launch parameters of the application such as:
-- the user directory (`userdir`)
-- the JRE runtime to use (`jdkhome`)
+- `*_userdir`: the user directory where logs, cache, plugins are stored
+- `jdkhome`: the location of the Java runtime used to run JDemetra+ on
+- `default_options`: any parameters passed to the Java runtime or JDemetra+ during startup such as memory configuration parameters, debugging options, fontsize, look and feel switches, ...
+- `extra_clusters`: the paths to additional clusters separated by colons (Linux, Solaris, Mac OS X) or semicolons (Windows)
 
-There is also a **user config file** that overrides the main file and is located at `userdir/etc/nvdemetra.conf/`.  
+There is also a **user config file** that overrides the main file and is located at `{user-dir}/etc/nbdemetra.conf`.  
 It is useful when a user needs a specific configuration or if the user has not the permission to modify the main config.
 
 ## Troubleshooting
