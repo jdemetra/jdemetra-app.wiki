@@ -1,13 +1,13 @@
-###How to modify JDemetra+ specifications properties messages?
+### How to modify JDemetra+ specifications properties messages?
 
-####Context
+#### Context
 
 Into the "Specification panel, all the properties could have an explanation about the impact they have at the bottom of the panel  
 ![NbDemetra - Branding](./assets/NbDemetra-Branding.jpg)  
 
 Actually those messages were coded inside the class files and could not be modified easily.
 
-####Branding
+#### Branding
 
 With NetBeans, there is a way to externalize a string message by using the attribute `@Messages` of the [org.openide.util.NbBundle.Messages](http://bits.netbeans.org/dev/javadoc/org-openide-util/org/openide/util/NbBundle.Messages.html) class.
 
@@ -16,7 +16,7 @@ This attribute generate a `Bundle.properties` file for each package and create a
 Using the _Branding_ functionality of NetBeans will help you if you want to expand those properties messages.  
 Basically you could modify only one (or many) messages without going inside the code. You can just change one message and the _Branding_ functionality will create a new `Bundle.properties` file that will contain the new key/value. This `Bundle.properties` file will contain one, many or all the *key/value* and will be use first in the replacement of the variables by your message.
 
-####How to?
+#### How to?
 
 1.	Open the jdemetra-app project in NetBeans
 2.	Right-Click on the NbDemetra – Branding project  
