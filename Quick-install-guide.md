@@ -13,7 +13,7 @@ JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to
 1. Download the platform-independent zip package at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
 2. Extract it to any folder on your system
-3. The executable file is located in the `_DEMETRA_PATH_/bin` directory:  
+3. Create a shortcut to the executable file located in the `_DEMETRA_PATH_/bin` directory:  
    Windows: `nbdemetra64.exe`  
    Linux, Solaris and macOS: `$ ./nbdemetra`
 
@@ -54,6 +54,6 @@ If the launching of JDemetra+ fails, you can try the following operations:
 It is also possible to **customize** the **startup** of JDemetra+ by adding some **options on the command line**:  
 * `--jdkhome`: specify the path of a **specific JRE**  
   e.g. `nbdemetra64.exe --jdkhome "_JAVA_PATH_"`
-* `--userdir`: specify a **custom user directory** that can be used to **launch several JD+ sessions** at the same time  
+* `--userdir`: specify a **custom user directory** that can be used to **launch several sessions** at the same time  
   e.g. `nbdemetra64.exe --userdir "_USERDIR_PATH_"`
 
