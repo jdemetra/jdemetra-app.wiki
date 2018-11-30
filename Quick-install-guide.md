@@ -34,15 +34,20 @@ To run JDemetra+ with Java 11, you need to download additional binaries and [edi
 4. Set the path to the additional binaries  
 `extra_clusters="_EXTRA_PATH_"`
 
+## User directory
+The user directory (i.e. `_USERDIR_PATH_`) is the place where logs, cache and plugins are stored.  
+Its default location depends on your platform:
+  - Windows: `%appdata%/.nbdemetra/dev`
+  - Linux and Solaris: `~/.nbdemetra/dev`
+  - macOS: `~/Library/Application Support/.nbdemetra/dev`
+
+Its location can be customized by [editing the config file](#config-file).
+
 ## Config file
 
 The **main config file** of JDemetra+ is located at `_DEMETRA_PATH_/etc/nbdemetra.conf`.  
 It can be used to customize the launch parameters of the application such as:
-- `*_userdir`: the location of the user directory where logs, cache and plugins are stored.  
-The default location depends on your platform:
-  - Windows: `%appdata%/.nbdemetra/dev`
-  - Linux and Solaris: `~/.nbdemetra/dev`
-  - macOS: `~/Library/Application Support/.nbdemetra/dev`
+- `*_userdir`: the user directory  
 - `jdkhome`: the location of the Java runtime used to run JDemetra+ on
 - `default_options`: any parameters passed to the Java runtime or JDemetra+ during startup such as memory configuration parameters, debugging options, fontsize, look and feel switches, ...
 - `extra_clusters`: the paths to additional clusters separated by colons (Linux, Solaris, macOS) or semicolons (Windows)
