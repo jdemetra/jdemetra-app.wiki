@@ -12,27 +12,27 @@ JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to
 
 1. Download the platform-independent zip package at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
-2. Extract it to any folder on your system
+2. Extract it to any folder on your system (i.e. `_DEMETRA_PATH_`)
 3. Create a shortcut to the executable file located in the `_DEMETRA_PATH_/bin` directory:  
    Windows: `nbdemetra64.exe`  
    Linux, Solaris and macOS: `$ ./nbdemetra`
 
 ### Java 9/10 specific instructions
 To run JDemetra+ with Java 9 or 10, you need to [edit the config file](#config-file):
-1. set the path to Java binaries  
+1. Set the path to Java binaries  
 `jdkhome="_JAVA_PATH_"`
-2. add the module option that allows an XML engine (JAXB) to be available at runtime  
+2. Add the module option that allows an XML engine (JAXB) to be available at runtime  
 `default_options="-J--add-modules=java.xml.bind ..."`
 
 ### Java 11 specific instructions
 To run JDemetra+ with Java 11, you need to download additional binaries and [edit the config file](#config-file):
 1. Download the latest release of netbeans8-over-jdk11 at  
 [https://github.com/nbbrd/netbeans8-over-jdk11/releases/latest](https://github.com/nbbrd/netbeans8-over-jdk11/releases/latest)
-2. Extract it to any folder on your system
-3. set the path to Java binaries  
+2. Extract it to any folder on your system (i.e. `_EXTRA_PATH_`)
+3. Set the path to Java binaries  
 `jdkhome="_JAVA_PATH_"`
-4. set the path to the additional binaries  
-`extra_clusters="..."`
+4. Set the path to the additional binaries  
+`extra_clusters="_EXTRA_PATH_"`
 
 ## Config file
 
