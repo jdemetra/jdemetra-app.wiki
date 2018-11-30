@@ -24,6 +24,16 @@ To run JDemetra+ with Java 9 or 10, you need to [edit the config file](#config-f
 2. add the module option that allows an XML engine (JAXB) to be available at runtime  
 `default_options="-J--add-modules=java.xml.bind ..."`
 
+### Java 11 specific instructions
+To run JDemetra+ with Java 11, you need to download additional binaries and [edit the config file](#config-file):
+1. Download the latest release of netbeans8-over-jdk11 at  
+[https://github.com/nbbrd/netbeans8-over-jdk11/releases/latest](https://github.com/nbbrd/netbeans8-over-jdk11/releases/latest)
+2. Extract it to any folder on your system
+3. set the path to Java binaries  
+`jdkhome="_JAVA_PATH_"`
+4. set the path to the additional binaries  
+`extra_clusters="..."`
+
 ## Config file
 
 The **main config file** of JDemetra+ is located at `_DEMETRA_PATH_/etc/nbdemetra.conf`.  
