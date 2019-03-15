@@ -10,7 +10,7 @@ JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to
 You can download a free, binary distribution of the OpenJDK at one of the following provider:
 - [Zulu JDK](https://www.azul.com/downloads/zulu/)
 - [AdoptOpenJDK](https://adoptopenjdk.net/)
-- [Amazon Corretto](https://aws.amazon.com/fr/corretto/)
+- [Amazon Corretto](https://aws.amazon.com/corretto/)
 
 ## Installation instructions
 
