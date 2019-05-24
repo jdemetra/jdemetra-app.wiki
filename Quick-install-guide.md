@@ -72,7 +72,8 @@ If the launching of JDemetra+ fails, you can try the following operations:
 
 It is also possible to **customize** the **startup** of JDemetra+ by adding some **options on the command line**:  
 * `--jdkhome`: specify the path of a **specific JRE**  
-  e.g. `nbdemetra64.exe --jdkhome "_JAVA_PATH_"`
+  e.g. `nbdemetra64.exe --jdkhome "_JAVA_PATH_"`  
+  e.g. `nbdemetra64.exe --jdkhome %JAVA_HOME%`  
 * `--userdir`: specify a **custom user directory** that can be used to **launch several sessions** at the same time  
   e.g. `nbdemetra64.exe --userdir "_USERDIR_PATH_"`
 
