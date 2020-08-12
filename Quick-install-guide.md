@@ -14,29 +14,12 @@ You can download a free, binary distribution of the OpenJDK at one of the follow
 
 ## Installation instructions
 
-1. Download the platform-independent zip package at:  
+1. Download the platform-independent zip package (`jdemetra-x.y.z-bin.zip`) at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
 2. Extract it to any folder on your system (i.e. `_DEMETRA_PATH_`)
 3. Create a shortcut to the executable file located in the `_DEMETRA_PATH_/bin` directory:  
    Windows: `nbdemetra64.exe`  
    Linux, Solaris and macOS: `$ ./nbdemetra`
-
-### Java 9/10 specific instructions
-To run JDemetra+ with Java 9 or 10, you need to [edit the config file](#config-file):
-1. Set the path to Java binaries  
-`jdkhome="_JAVA_PATH_"`
-2. Add the module option that allows an XML engine (JAXB) to be available at runtime  
-`default_options="-J--add-modules=java.xml.bind ..."`
-
-### Java 11 specific instructions
-To run JDemetra+ with Java 11, you need to download additional binaries and [edit the config file](#config-file):
-1. Download the latest release of netbeans8-over-jdk11 at  
-[https://github.com/nbbrd/netbeans8-over-jdk11/releases/latest](https://github.com/nbbrd/netbeans8-over-jdk11/releases/latest)
-2. Extract it to any folder on your system (i.e. `_EXTRA_PATH_`)
-3. Set the path to Java binaries  
-`jdkhome="_JAVA_PATH_"`
-4. Set the path to the additional binaries  
-`extra_clusters="_EXTRA_PATH_"`
 
 ## User directory
 The user directory (i.e. `_USERDIR_PATH_`) is the place where logs, cache and plugins are stored.  
