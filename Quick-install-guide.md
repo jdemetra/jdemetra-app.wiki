@@ -17,7 +17,7 @@ JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to
 2. Run the installer and follow the instructions.
 
 **Note:** in some cases, the installer is unable to locate the JRE. Fortunately, it is possible to set its location explicitly by using the option `--javahome`  
-e.g. `jdemetra-2.2.3-setup-windows.exe --javahome C:\somedir\Java8`
+e.g. `jdemetra-2.2.3-setup-windows.exe --javahome "C:\somedir\Java8"`
 
 ## Manual installation
 
