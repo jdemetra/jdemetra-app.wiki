@@ -9,7 +9,7 @@ JDemetra+ runs on any operating systems that support the Java VM (Virtual Machin
 JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on such as **OpenJDK**.  
 You can download a free, binary distribution of the OpenJDK at one of the following provider:
 - [Zulu JDK](https://www.azul.com/downloads/zulu/)
-- [AdoptOpenJDK](https://adoptopenjdk.net/)
+- [Adoptium](https://adoptium.net/) _(previously named AdoptOpenJDK)_
 - [Amazon Corretto](https://aws.amazon.com/corretto/)
 
 ## Installation instructions
