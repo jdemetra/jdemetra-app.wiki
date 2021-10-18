@@ -6,18 +6,17 @@ This guide provides basic installation instructions of **JDemetra+ for users and
 
 JDemetra+ runs on any operating systems that support the Java VM (Virtual Machine) such as Microsoft **Windows**, **Solaris** OS, Apple **macOS**, **Ubuntu** and other various **Linux** distributions.
 
-JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on such as **OpenJDK**.  
-You can download a free, binary distribution of the OpenJDK at one of the following provider:
-- [Zulu JDK](https://www.azul.com/downloads/zulu/)
-- [Adoptium](https://adoptium.net/) _(previously named AdoptOpenJDK)_
-- [Amazon Corretto](https://aws.amazon.com/corretto/)
+JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to run on such as **OpenJDK**. You can download a free, binary distribution of the OpenJDK at one of the following provider:
+[Zulu JDK](https://www.azul.com/downloads/zulu/),
+[Adoptium](https://adoptium.net/),
+[Amazon Corretto](https://aws.amazon.com/corretto/).
 
 ## Automatic installation
 1. Download the platform-dependent installer (`jdemetra-X.Y.Z-setup-PLATFORM.EXT`) at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
 2. Run the installer and follow the instructions.
 
-**Note:** in some cases, the installer is unable to locate the JRE. Fortunately, it is possible to set it explicitly by using the option `--javahome`  
+**Note:** in some cases, the installer is unable to locate the JRE. Fortunately, it is possible to set its location explicitly by using the option `--javahome`  
 e.g. `jdemetra-2.2.3-setup-windows.exe --javahome C:\somedir\Java8`
 
 ## Manual installation
