@@ -12,9 +12,17 @@ You can download a free, binary distribution of the OpenJDK at one of the follow
 - [Adoptium](https://adoptium.net/) _(previously named AdoptOpenJDK)_
 - [Amazon Corretto](https://aws.amazon.com/corretto/)
 
-## Installation instructions
+## Automatic installation
+1. Download the platform-dependent installer (`jdemetra-X.Y.Z-setup-PLATFORM.EXT`) at:  
+   [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
+2. Run the installer and follow the instructions.
 
-1. Download the platform-independent zip package (`jdemetra-x.y.z-bin.zip`) at:  
+**Note:** in some cases, the installer is unable to locate the JRE. Fortunately, it is possible to set it explicitly by using the option `--javahome`  
+e.g. `jdemetra-2.2.3-setup-windows.exe --javahome C:\somedir\Java8`
+
+## Manual installation
+
+1. Download the platform-independent zip package (`jdemetra-X.Y.Z-bin.zip`) at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
 2. Extract it to any folder on your system (i.e. `_DEMETRA_PATH_`)
 3. Create a shortcut to the executable file located in the `_DEMETRA_PATH_/bin` directory:  
