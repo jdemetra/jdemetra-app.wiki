@@ -1,9 +1,11 @@
 # Plugins
 
-JDemetra+ is a modular application whose capabilities can be extended by plugins.  
+JDemetra+ is an application whose capabilities can be broaden by plugins.  
 Technicaly, these plugins are just regular zip files with an `.nbm` extension.
 
-## Manual installation
+## Installation
+
+### Manual installation
 
 Plugins can be installed manually and are stored in the user directory.  
 The user directory path is displayed in the `About` dialog of the `Help>About` menu.
@@ -18,13 +20,13 @@ The user directory path is displayed in the `About` dialog of the `Help>About` m
 8. Then click `Install` button in the Plugins dialog. 
 9. Complete the installation wizard by clicking `Next >`, agreeing to the license terms and clicking `Install` button. 
 
-## Semi-automatic installation
+### Semi-automatic installation
 
 Plugins can be downloaded directly by JD+ from `Update Centers`.  
 To do so, your need to add a new update center in the `Settings` tab of the `Plugins` window.  
 Once this is done, new plugins will be available in the `Available Plugins` tab.
 
-## Automatic installation
+### Automatic installation
 
 It is possible to install plugins without any user interaction.  
 To so so, you need to create a [cluster](http://wiki.netbeans.org/DevFaqWhatIsACluster):
