@@ -11,15 +11,27 @@ JDemetra+ requires a **Java SE Runtime Environment (JRE) version 8 or later** to
 [Adoptium](https://adoptium.net/),
 [Amazon Corretto](https://aws.amazon.com/corretto/).
 
-## Automatic installation
+## Guided installation
+
 1. Download the platform-dependent installer (`jdemetra-X.Y.Z-setup-PLATFORM.EXT`) at:  
    [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
 2. Run the installer and follow the instructions.
 
-**Note 1:** in some cases, the installer is unable to locate the JRE. Fortunately, it is possible to set its location explicitly by using the option `--javahome`  
-e.g. `jdemetra-2.2.3-setup-windows.exe --javahome "C:\somedir\Java8"`
+>**Note 1:** in some cases, the installer is unable to locate the JRE.  
+Fortunately, it is possible to set its location explicitly by using the option `--javahome`  
+e.g. `jdemetra-2.2.4-setup-windows.exe --javahome "C:\somedir\Java8"`
 
-**Note 2:** the installation fails with JRE version > 14. In this case, use the manual installation instead.
+>**Note 2:** the installation may be blocked by your operating system.  
+Possible solutions: [Windows (Microsoft Defender SmartScreen)](https://www.addictivetips.com/windows-tips/fix-no-run-anyway-option-on-smartscreen-windows-10/) and [macOS (Gatekeeper)](https://www.addictivetips.com/windows-tips/fix-no-run-anyway-option-on-smartscreen-windows-10/). 
+
+## Silent installation
+
+1. Download the platform-dependent installer (`jdemetra-X.Y.Z-setup-PLATFORM.EXT`) at:  
+   [https://github.com/jdemetra/jdemetra-app/releases/latest](https://github.com/jdemetra/jdemetra-app/releases/latest)
+2. Run the installer with the option `--record` in order to create an installation script.  
+   e.g. `jdemetra-2.2.4-setup-windows.exe --record silent-install.xml`
+3. Run the installer with the option `--silent` to replay the installation with the installation script.  
+   e.g. `jdemetra-2.2.4-setup-windows.exe --silent silent-install.xml`
 
 ## Manual installation
 
